@@ -1,0 +1,5 @@
+.env
+data/*
+proof/*
+*.log
+__pycache__/
